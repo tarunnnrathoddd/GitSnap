@@ -8,6 +8,20 @@
 
 html {
   font-family: "Space Mono", sans-serif;
+  font-size: 14px;
+}
+
+/* Responsive font sizing */
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 16px;
+  }
 }
 
 h1,
@@ -29,6 +43,8 @@ body {
   --bio-color: #ffffff;
   --btn-color: #0079ff;
   background-color: var(--bgc-color);
+  min-height: 100vh;
+  padding: 10px;
 }
 
 body.light {

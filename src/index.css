@@ -11,3 +11,17 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Improve touch target sizes for mobile */
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* Prevent zoom on iOS when clicking input fields */
+input,
+textarea,
+select {
+  font-size: 16px;
+}

@@ -1,7 +1,8 @@
 .toggle {
   display: flex;
   flex-direction: row;
-  column-gap: 10px;
+  align-items: center;
+  gap: 8px;
 }
 
 .toggle input[type="checkbox"] {
@@ -9,24 +10,33 @@
 }
 
 .toggle label {
-  background: url("../images/icon-sun.svg") no-repeat;
+  background: url("../images/icon-sun.svg") no-repeat center;
+  background-size: contain;
   filter: invert(0%) sepia(100%) saturate(15%) hue-rotate(237deg)
     brightness(99%) contrast(104%);
   cursor: pointer;
   display: inline-block;
   transition: all ease-in-out 0.3s;
-  width: 20px;
+  width: 18px;
+  height: 18px;
   aspect-ratio: 1/1;
+  padding: 0;
+}
+
+.toggle label:hover {
+  opacity: 0.8;
 }
 
 .toggle input[type="checkbox"]:checked ~ label {
-  background: url("../images/icon-moon.svg") no-repeat;
+  background: url("../images/icon-moon.svg") no-repeat center;
+  background-size: contain;
   filter: invert(100%) sepia(56%) saturate(0%) hue-rotate(241deg)
     brightness(111%) contrast(100%);
 }
 
 .toggle input[type="checkbox"]:checked {
-  background: url("../images/icon-moon.svg") no-repeat;
+  background: url("../images/icon-moon.svg") no-repeat center;
+  background-size: contain;
   filter: invert(100%) sepia(56%) saturate(0%) hue-rotate(241deg)
     brightness(111%) contrast(100%);
 }
@@ -38,6 +48,24 @@
 
 .toggle p {
   text-transform: uppercase;
+  font-size: 0.75rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .toggle {
+    gap: 10px;
+  }
+
+  .toggle label {
+    width: 20px;
+    height: 20px;
+  }
+
+  .toggle p {
+    font-size: 0.85rem;
+  }
 }
 
 .dark {

@@ -14,10 +14,10 @@ const Input = (props) => {
 
   return (
     <form className={styles.form} onSubmit={searchUserHandler}>
-      <img src={search} alt="search icon" style={{ height:'50%',marginLeft:'10px'}}/>
+      <img src={search} alt="search icon\" style={{ height: '20px', width: '20px', margin: '0 4px' }} />
       <input type="text" ref={choice} placeholder="Search Github username..." />
-      <div>
-        <p className="error">{props.error}</p>
+      <div className={styles.err}>
+        <p className={styles.p}>{props.error}</p>
         <button type="submit" >Search</button>
       </div>
     </form>
