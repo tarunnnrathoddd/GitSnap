@@ -9,8 +9,15 @@
   padding: 16px;
   gap: 12px;
   background-color: var(--card-color);
-  box-shadow: 0px 10px 37px -18px black;
+  /* box-shadow: 0px 10px 37px -18px black; */
   border-radius: 10px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
 }
 
 @media (min-width: 768px) {
@@ -59,6 +66,7 @@ a:hover {
 .name h2 a {
   color: var(--logo-color);
   text-decoration: none;
+  font-size: 24px bold;;
 }
 
 .name h2 a:hover {
@@ -100,7 +108,7 @@ a:hover {
   margin: 0;
   grid-area: bio;
   color: var(--bio-color);
-  font-size: 0.9rem;
+  font-size: 16px normal;
   line-height: 1.5;
 }
 
@@ -179,9 +187,11 @@ tr:not(:first-child) th {
   font-size: 0.9rem;
 }
 
+/* location icon */
+
 .contact ul li img {
-  height: 20px;
-  width: 20px;
+  height: 18px;
+  width: 15px;
 }
 
 .contact ul li a {
@@ -208,7 +218,7 @@ tr:not(:first-child) th {
 
   .contact ul li img {
     height: 20px;
-    width: 20px;
+    width: 0px;
   }
 }
 
