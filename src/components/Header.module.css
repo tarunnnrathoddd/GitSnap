@@ -9,6 +9,19 @@
   padding: 0 10px;
 }
 
+.titleContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  margin-top: 3px;
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+}
+
 .header h3 {
   font-size: 1.3rem;
   color: var(--logo-color);
@@ -16,6 +29,7 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  margin: 0;
 }
 
 @media (min-width: 768px) {
